@@ -1,1 +1,1 @@
-# furgoteamplugin
+# Репозиторий по которому даются плагины FurgoTeam.
